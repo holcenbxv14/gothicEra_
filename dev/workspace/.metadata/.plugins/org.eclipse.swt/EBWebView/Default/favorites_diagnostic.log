@@ -256,3 +256,23 @@
 2026-12-10 18:12:14.960: [INFO] BookmarkModelLoaded, ids_reassigned: 0
 2026-12-10 18:12:14.960: [INFO] BookmarksLoadDropped droppedNodes=0
 2026-12-10 18:12:14.960: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-10 18:22:16.350: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-11 14:12:04.479: [INFO] CurrentProfilePath: C:\Users\jorge\OneDrive\Desktop\dev\workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-11 14:12:04.479: [INFO] Profiles total count: 1
+2026-12-11 14:12:04.479: [INFO] Profile: name=Perfil 1 path=C:\Users\jorge\OneDrive\Desktop\dev\workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-10T18:21:30.780Z
+2026-12-11 14:12:04.479: [INFO] LastUsedProfileDir: C:\Users\jorge\OneDrive\Desktop\dev\workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-11 14:12:04.479: [INFO] MostRecentlyActiveProfile: name=Perfil 1 path=C:\Users\jorge\OneDrive\Desktop\dev\workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-10T18:21:30.780Z
+2026-12-11 14:12:04.479: [INFO] OnDoneLoading sync enabled: 0
+2026-12-11 14:12:04.479: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-11 14:12:04.479: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-11 14:12:04.479: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-11 19:02:46.013: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-12 00:45:02.166: [INFO] CurrentProfilePath: C:\Users\jorge\OneDrive\Desktop\dev\workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-12 00:45:02.166: [INFO] Profiles total count: 1
+2026-12-12 00:45:02.166: [INFO] Profile: name=Perfil 1 path=C:\Users\jorge\OneDrive\Desktop\dev\workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-11T14:12:14.281Z
+2026-12-12 00:45:02.166: [INFO] LastUsedProfileDir: C:\Users\jorge\OneDrive\Desktop\dev\workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-12 00:45:02.166: [INFO] MostRecentlyActiveProfile: name=Perfil 1 path=C:\Users\jorge\OneDrive\Desktop\dev\workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-11T14:12:14.281Z
+2026-12-12 00:45:02.166: [INFO] OnDoneLoading sync enabled: 0
+2026-12-12 00:45:02.166: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-12 00:45:02.166: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-12 00:45:02.166: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1

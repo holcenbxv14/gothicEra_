@@ -50,7 +50,6 @@ INDEX VERSION 1.134+C:\Users\jorge\OneDrive\Desktop\dev\workspace\.metadata\.plu
 1067900636.index
 802918527.index
 3101935137.index
-4090583820.index
 3321023607.index
 3517455715.index
 565128476.index

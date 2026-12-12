@@ -58,4 +58,12 @@ public class Enemy {
 		return XP_REWARD;
 	}
 
- }
+	public float getCenterX() {
+		return this.x + SIZE / 2;
+	}
+
+	public float getCenterY() {
+		return this.y + SIZE / 2;
+	}
+
+}

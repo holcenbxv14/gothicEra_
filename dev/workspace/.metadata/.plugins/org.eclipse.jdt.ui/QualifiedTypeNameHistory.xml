@@ -4,7 +4,6 @@
     <fullyQualifiedTypeName name="java.awt.List"/>
     <fullyQualifiedTypeName name="com.badlogic.gdx.graphics.PerspectiveCamera"/>
     <fullyQualifiedTypeName name="java.lang.Record"/>
-    <fullyQualifiedTypeName name="com.badlogic.gdx.graphics.glutils.ShapeRenderer"/>
     <fullyQualifiedTypeName name="java.util.Vector"/>
     <fullyQualifiedTypeName name="com.badlogic.gdx.math.Vector3"/>
     <fullyQualifiedTypeName name="com.badlogic.gdx.math.Rectangle"/>
@@ -21,7 +20,6 @@
     <fullyQualifiedTypeName name="java.util.List"/>
     <fullyQualifiedTypeName name="java.util.Collection"/>
     <fullyQualifiedTypeName name="java.util.Collections"/>
-    <fullyQualifiedTypeName name="java.util.ArrayList"/>
     <fullyQualifiedTypeName name="com.holcenbxv.arpg.UpgradePool"/>
     <fullyQualifiedTypeName name="com.sun.java.swing.action.ApplyAction"/>
     <fullyQualifiedTypeName name="java.util.function.BiConsumer"/>
@@ -32,4 +30,8 @@
     <fullyQualifiedTypeName name="com.badlogic.gdx.Input"/>
     <fullyQualifiedTypeName name="com.badlogic.gdx.Input.Keys"/>
     <fullyQualifiedTypeName name="com.badlogic.gdx.graphics.glutils.ShapeRenderer.ShapeType"/>
+    <fullyQualifiedTypeName name="com.badlogic.gdx.graphics.glutils.ShapeRenderer"/>
+    <fullyQualifiedTypeName name="java.util.ArrayList"/>
+    <fullyQualifiedTypeName name="com.holcenbxv.arpg.ItemGenerator"/>
+    <fullyQualifiedTypeName name="com.holcenbxv.arpg.GroundItem"/>
 </qualifiedTypeNameHistroy>

@@ -30,6 +30,7 @@ public class gothicEraClass extends ApplicationAdapter {
 	private static final float SKILL_COOLDOWN = 5f;
 	private static final int SKILL_PROJECTILES = 12;
 	private static final int SKILL_DAMAGE = 15;
+	private static final float DROP_CHANCE = 0.15f;
 
 	private ShapeRenderer shapes;
 	private OrthographicCamera camera;
@@ -47,6 +48,9 @@ public class gothicEraClass extends ApplicationAdapter {
 	private OrthographicCamera uiCamera;
 	private boolean choosingUpgrade;
 	private List<Upgrade> options;
+	private Equipment equipment;
+	private List<GroundItem> groundItems;
+	private ItemGenerator itemGenerator;
 
 	@Override
 	public void create() {
@@ -59,6 +63,8 @@ public class gothicEraClass extends ApplicationAdapter {
 		projectiles = new ArrayList<Projectile>();
 		enemyProjectiles = new ArrayList<Projectile>();
 		upgradePool = new UpgradePool();
+		itemGenerator = new ItemGenerator();
+		groundItems = new ArrayList<GroundItem>();
 		batch = new SpriteBatch();
 		font = new BitmapFont();
 		shapes = new ShapeRenderer();
@@ -172,8 +178,12 @@ public class gothicEraClass extends ApplicationAdapter {
 		}
 		for (Enemy enemy : enemies) {
 			if (enemy.isDead()) {
+				float aux = Math.min(1f, DROP_CHANCE * player.getDropChance());
+				if (MathUtils.randomBoolean(aux)) {
+					groundItems.add(new GroundItem(itemGenerator.generateRandom(player.getItemRarity()),
+							enemy.getCenterX(), enemy.getCenterY()));
+				}
 				if (player.addExperience(enemy.getXpReward())) {
-					System.out.println("Nivel " + player.getLevel());
 					options = upgradePool.pickRandom(3);
 					choosingUpgrade = true;
 				}
@@ -194,6 +204,9 @@ public class gothicEraClass extends ApplicationAdapter {
 		for (Rectangle wall : walls) {
 			shapes.setColor(0.35f, 0.35f, 0.4f, 1f);
 			shapes.rect(wall.getX(), wall.getY(), wall.getWidth(), wall.getHeight());
+		}
+		for (GroundItem groundItem : groundItems) {
+			groundItem.draw(shapes);
 		}
 		for (Enemy enemy : enemies) {
 			enemy.draw(shapes);
@@ -278,9 +291,11 @@ public class gothicEraClass extends ApplicationAdapter {
 
 	private void restart() {
 		player = new Player(300f, 300f);
+		equipment = new Equipment(player);
 		enemies.clear();
 		projectiles.clear();
 		enemyProjectiles.clear();
+		groundItems.clear();
 		shootTimer = 0;
 		spawnTimer = 0;
 		skillTimer = 0;
@@ -320,3 +335,4 @@ public class gothicEraClass extends ApplicationAdapter {
 }
 //cd OneDrive\Desktop\dev\gothicEra
 //.\gradlew.bat lwjgl3:run
+//C:\Users\Jorge.Perez\Desktop\dev\gothicEra
