@@ -17,3 +17,33 @@
 2026-12-01 23:02:53.092: [INFO] BookmarksLoadDropped droppedNodes=0
 2026-12-01 23:02:53.092: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
 2026-12-01 23:03:00.251: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-12 01:17:39.224: [INFO] CurrentProfilePath: C:\Users\jorge\gothicEra_\dev\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-12 01:17:39.224: [INFO] Profiles total count: 1
+2026-12-12 01:17:39.224: [INFO] Profile: name=Perfil 1 path=C:\Users\jorge\gothicEra_\dev\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-01T23:03:00.088Z
+2026-12-12 01:17:39.224: [INFO] LastUsedProfileDir: C:\Users\jorge\gothicEra_\dev\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-12 01:17:39.224: [INFO] MostRecentlyActiveProfile: name=Perfil 1 path=C:\Users\jorge\gothicEra_\dev\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-01T23:03:00.088Z
+2026-12-12 01:17:39.224: [INFO] OnDoneLoading sync enabled: 0
+2026-12-12 01:17:39.224: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-12 01:17:39.224: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-12 01:17:39.224: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-12 01:18:29.461: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-12 01:19:46.900: [INFO] CurrentProfilePath: C:\Users\jorge\gothicEra_\dev\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-12 01:19:46.900: [INFO] Profiles total count: 1
+2026-12-12 01:19:46.900: [INFO] Profile: name=Perfil 1 path=C:\Users\jorge\gothicEra_\dev\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-12T01:18:29.063Z
+2026-12-12 01:19:46.900: [INFO] LastUsedProfileDir: C:\Users\jorge\gothicEra_\dev\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-12 01:19:46.900: [INFO] MostRecentlyActiveProfile: name=Perfil 1 path=C:\Users\jorge\gothicEra_\dev\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-12T01:18:29.063Z
+2026-12-12 01:19:46.900: [INFO] OnDoneLoading sync enabled: 0
+2026-12-12 01:19:46.900: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-12 01:19:46.900: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-12 01:19:46.900: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-12 01:20:16.734: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-12 01:20:36.788: [INFO] CurrentProfilePath: C:\Users\jorge\gothicEra_\dev\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-12 01:20:36.788: [INFO] Profiles total count: 1
+2026-12-12 01:20:36.788: [INFO] Profile: name=Perfil 1 path=C:\Users\jorge\gothicEra_\dev\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-12T01:19:50.139Z
+2026-12-12 01:20:36.788: [INFO] LastUsedProfileDir: C:\Users\jorge\gothicEra_\dev\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-12 01:20:36.788: [INFO] MostRecentlyActiveProfile: name=Perfil 1 path=C:\Users\jorge\gothicEra_\dev\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-12T01:19:50.139Z
+2026-12-12 01:20:36.788: [INFO] OnDoneLoading sync enabled: 0
+2026-12-12 01:20:36.788: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-12 01:20:36.788: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-12 01:20:36.788: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-12 01:20:43.532: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1

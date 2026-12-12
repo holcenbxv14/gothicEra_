@@ -1,2 +1,3 @@
-2026/12/02-00:02:45.844 5654 Creating DB C:\Users\jorge\OneDrive\Desktop\dev\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Local Storage\leveldb since it was missing.
-2026/12/02-00:02:45.853 5654 Reusing MANIFEST C:\Users\jorge\OneDrive\Desktop\dev\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Local Storage\leveldb/MANIFEST-000001
+2026/12/12-02:19:47.025 2728 Reusing MANIFEST C:\Users\jorge\gothicEra_\dev\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Local Storage\leveldb/MANIFEST-000001
+2026/12/12-02:19:47.026 2728 Recovering log #3
+2026/12/12-02:19:47.029 2728 Reusing old log C:\Users\jorge\gothicEra_\dev\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Local Storage\leveldb/000003.log 
